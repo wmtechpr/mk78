@@ -1,0 +1,15 @@
+{
+  "name": "mk78",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MK·78 — every key. every detail. Custom 78-key keyboard landing (DOM + CSS + Three.js floating caps + GSAP)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "vite": "^5.4.8"
+  }
+}
